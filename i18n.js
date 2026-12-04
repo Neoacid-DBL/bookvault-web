@@ -100,7 +100,7 @@ window.BV_I18N = {
         { icon: 'offline', label: 'Sin conexión',title: 'Modo avión, igual',
           body: 'No hay servidor ni sincronización que se caiga. Puedes tener el móvil desconectado siempre y la app funciona exactamente igual.' },
         { icon: 'eyeoff',  label: 'Anuncios',    title: 'Ni uno mientras lees',
-          body: 'Los anuncios viven en las pantallas de navegación. Dentro del libro no hay banner ni corte a mitad de página, y los primeros días no salta ninguno a pantalla completa.' }
+          body: 'Los anuncios viven en las pantallas de navegación. Dentro del libro no hay banner ni corte a mitad de página, y el primer día no salta ninguno a pantalla completa.' }
       ]
     },
 
@@ -247,7 +247,7 @@ window.BV_I18N = {
         { icon: 'offline', label: 'Offline',   title: 'Airplane mode, same app',
           body: 'There is no server and no sync to fail. Keep the phone offline forever and the app behaves exactly the same.' },
         { icon: 'eyeoff',  label: 'Ads',       title: 'Not one while you read',
-          body: 'Ads live on the browsing screens. Inside a book there is no banner and no interruption mid-page, and no full-screen ad pops up during the first few days.' }
+          body: 'Ads live on the browsing screens. Inside a book there is no banner and no interruption mid-page, and no full-screen ad pops up on your first day.' }
       ]
     },
 
@@ -394,7 +394,7 @@ window.BV_I18N = {
         { icon: 'offline', label: 'Hors ligne',   title: 'Mode avion, même appli',
           body: 'Pas de serveur ni de synchronisation qui plante. Votre téléphone peut rester hors ligne pour toujours, l’application fonctionne exactement pareil.' },
         { icon: 'eyeoff',  label: 'Publicité',    title: 'Aucune pendant la lecture',
-          body: 'Les publicités restent sur les écrans de navigation. Dans un livre, ni bannière ni interruption en pleine page, et aucune publicité plein écran les premiers jours.' }
+          body: 'Les publicités restent sur les écrans de navigation. Dans un livre, ni bannière ni interruption en pleine page, et aucune publicité plein écran le premier jour.' }
       ]
     },
 
@@ -541,7 +541,7 @@ window.BV_I18N = {
         { icon: 'offline', label: 'Offline',      title: 'Flugmodus, gleiche App',
           body: 'Kein Server und keine Synchronisierung, die ausfallen kann. Lass dein Handy für immer offline – die App funktioniert genau gleich.' },
         { icon: 'eyeoff',  label: 'Werbung',      title: 'Keine beim Lesen',
-          body: 'Werbung gibt es nur auf den Übersichtsseiten. Im Buch gibt es weder Banner noch Unterbrechung mitten auf der Seite, und in den ersten Tagen erscheint keine Vollbildwerbung.' }
+          body: 'Werbung gibt es nur auf den Übersichtsseiten. Im Buch gibt es weder Banner noch Unterbrechung mitten auf der Seite, und am ersten Tag erscheint keine Vollbildwerbung.' }
       ]
     },
 
@@ -688,7 +688,7 @@ window.BV_I18N = {
         { icon: 'offline', label: 'Offline',     title: 'Modalità aereo, stessa app',
           body: 'Nessun server e nessuna sincronizzazione che si blocca. Puoi tenere il telefono sempre offline e l’app funziona esattamente allo stesso modo.' },
         { icon: 'eyeoff',  label: 'Annunci',     title: 'Nessuno mentre leggi',
-          body: 'Gli annunci stanno nelle schermate di navigazione. Dentro il libro niente banner né interruzioni a metà pagina, e nei primi giorni non compare nessun annuncio a schermo intero.' }
+          body: 'Gli annunci stanno nelle schermate di navigazione. Dentro il libro niente banner né interruzioni a metà pagina, e il primo giorno non compare nessun annuncio a schermo intero.' }
       ]
     },
 
@@ -835,7 +835,7 @@ window.BV_I18N = {
         { icon: 'offline', label: 'Offline',      title: 'Modo avião, mesmo app',
           body: 'Não há servidor nem sincronização para falhar. Deixe o celular sempre offline e o app funciona exatamente igual.' },
         { icon: 'eyeoff',  label: 'Anúncios',     title: 'Nenhum enquanto você lê',
-          body: 'Os anúncios ficam nas telas de navegação. Dentro do livro não há banner nem interrupção no meio da página, e nos primeiros dias nenhum anúncio de tela cheia aparece.' }
+          body: 'Os anúncios ficam nas telas de navegação. Dentro do livro não há banner nem interrupção no meio da página, e no primeiro dia nenhum anúncio de tela cheia aparece.' }
       ]
     },
 
