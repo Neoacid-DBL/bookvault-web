@@ -21,7 +21,7 @@ window.BV_POLICY = {
       eyebrow: 'Política de privacidad',
       title: 'Tus libros. Tu lectura. Tu dispositivo.',
       sub: 'Tu biblioteca, tu progreso, tus anotaciones y tus estadísticas se quedan en el teléfono y nunca se envían. Lo único que sale son los anuncios, los informes de fallo —si no los apagas— y lo que tú decidas enviar.',
-      meta: 'Última actualización: 6 de noviembre de 2026',
+      meta: 'Última actualización: 4 de diciembre de 2026',
       author: 'Balda · por Daniel Barea',
       tldr: 'Sin cuenta · sin servidor propio · tus libros no se suben nunca · AdMob para los anuncios y Firebase para los fallos, con interruptor · la copia de seguridad y lo que compartes van adonde tú digas.'
     },
@@ -79,7 +79,7 @@ window.BV_POLICY = {
           'Un intersticial al cerrar un libro, y solo si ha habido lectura de verdad',
           'Anuncios con recompensa, siempre voluntarios, para desbloquear temas de balda durante 24 horas'
         ],
-        callout: 'Dentro del lector no hay publicidad. Ni banner ni corte a mitad de página. Y durante los primeros días de uso no salta ningún anuncio a pantalla completa —solo verás el vídeo que tú pidas para desbloquear un tema—; los banners de las pantallas de navegación sí aparecen desde el principio.',
+        callout: 'Dentro del lector no hay publicidad. Ni banner ni corte a mitad de página. Y durante el primer día de uso no salta ningún anuncio a pantalla completa —solo verás el vídeo que tú pidas para desbloquear un tema—; los banners de las pantallas de navegación sí aparecen desde el principio.',
         warn: 'Puedes cambiar de opinión cuando quieras: en Ajustes → Publicidad → Opciones de privacidad de los anuncios se reabre el mismo formulario, y lo que elijas allí sustituye a tu respuesta anterior. Esa entrada solo aparece donde el formulario es obligatorio, así que si no la ves es que en tu región no se te llegó a pedir consentimiento. Aparte de eso, desde Ajustes de Android → Google → Anuncios puedes limitar el seguimiento publicitario o borrar tu identificador; al restablecerlo, los anuncios dejan de asociarse al anterior.',
         links: [
           { label: 'Política de privacidad de Google', href: 'https://policies.google.com/privacy' },
@@ -194,7 +194,7 @@ window.BV_POLICY = {
       eyebrow: 'Privacy policy',
       title: 'Your books. Your reading. Your device.',
       sub: 'Your library, your progress, your highlights and your stats stay on the phone and are never sent anywhere. The only things that leave are the ads, the crash reports — unless you turn them off — and whatever you choose to send.',
-      meta: 'Last updated: 6 November 2026',
+      meta: 'Last updated: 4 December 2026',
       author: 'Balda · by Daniel Barea',
       tldr: 'No account · no server of our own · your books are never uploaded · AdMob for ads and Firebase for crashes, with an off switch · backups and what you share go wherever you say.'
     },
@@ -252,7 +252,7 @@ window.BV_POLICY = {
           'One interstitial when you close a book, and only if you actually read',
           'Rewarded ads, always opt-in, to unlock shelf themes for 24 hours'
         ],
-        callout: 'There is no advertising inside the reader. No banner, no interruption mid-page. And during the first days of use no full-screen ad pops up at all — only the video you choose to watch to unlock a theme; the banners on the browsing screens do appear from the start.',
+        callout: 'There is no advertising inside the reader. No banner, no interruption mid-page. And during the first day of use no full-screen ad pops up at all — only the video you choose to watch to unlock a theme; the banners on the browsing screens do appear from the start.',
         warn: 'You can change your mind whenever you like: Settings → Ads → Ad privacy options reopens the same form, and whatever you choose there replaces your earlier answer. That entry only appears where the form is required, so if you cannot see it, consent was never asked for in your region. Separately, from Android Settings → Google → Ads you can limit ad tracking or delete your identifier; resetting it stops ads from being tied to the previous one.',
         links: [
           { label: 'Google Privacy Policy', href: 'https://policies.google.com/privacy' },
@@ -367,7 +367,7 @@ window.BV_POLICY = {
       eyebrow: 'Politique de confidentialité',
       title: 'Vos livres. Votre lecture. Votre appareil.',
       sub: 'Votre bibliothèque, votre progression, vos annotations et vos statistiques restent sur le téléphone et ne sont jamais envoyées. Ce qui sort : les publicités, les rapports de plantage — sauf si vous les désactivez — et ce que vous choisissez d’envoyer.',
-      meta: 'Dernière mise à jour : 6 novembre 2026',
+      meta: 'Dernière mise à jour : 4 décembre 2026',
       author: 'Balda · par Daniel Barea',
       tldr: 'Sans compte · aucun serveur à nous · vos livres ne sont jamais envoyés · AdMob pour la publicité et Firebase pour les plantages, désactivable · la sauvegarde et ce que vous partagez vont où vous le décidez.'
     },
@@ -425,7 +425,7 @@ window.BV_POLICY = {
           'Un interstitiel à la fermeture d’un livre, et seulement s’il y a eu une vraie lecture',
           'Des annonces avec récompense, toujours volontaires, pour débloquer des thèmes d’étagère pendant 24 heures'
         ],
-        callout: 'Aucune publicité dans la liseuse. Ni bannière, ni interruption en pleine page. Et pendant les premiers jours, aucune annonce plein écran ne s’affiche — seulement la vidéo que vous choisissez de regarder pour débloquer un thème ; les bannières des écrans de navigation, elles, apparaissent dès le début.',
+        callout: 'Aucune publicité dans la liseuse. Ni bannière, ni interruption en pleine page. Et pendant le premier jour, aucune annonce plein écran ne s’affiche — seulement la vidéo que vous choisissez de regarder pour débloquer un thème ; les bannières des écrans de navigation, elles, apparaissent dès le début.',
         warn: 'Vous pouvez changer d’avis quand vous voulez : Réglages → Publicité → Confidentialité des annonces rouvre le même formulaire, et votre nouveau choix remplace l’ancien. Cette entrée n’apparaît que là où le formulaire est obligatoire : si vous ne la voyez pas, votre consentement n’a pas été demandé dans votre région. Par ailleurs, depuis Paramètres Android → Google → Annonces, vous pouvez limiter le suivi publicitaire ou supprimer votre identifiant ; une fois réinitialisé, les annonces ne sont plus associées à l’ancien.',
         links: [
           { label: 'Règles de confidentialité de Google', href: 'https://policies.google.com/privacy' },
@@ -540,7 +540,7 @@ window.BV_POLICY = {
       eyebrow: 'Datenschutzerklärung',
       title: 'Deine Bücher. Dein Lesen. Dein Gerät.',
       sub: 'Deine Bibliothek, dein Fortschritt, deine Markierungen und deine Statistiken bleiben auf dem Handy und werden nie gesendet. Was rausgeht: die Werbung, die Absturzberichte – wenn du sie nicht abschaltest – und was du selbst verschickst.',
-      meta: 'Zuletzt aktualisiert: 6. November 2026',
+      meta: 'Zuletzt aktualisiert: 4. Dezember 2026',
       author: 'Balda · von Daniel Barea',
       tldr: 'Kein Konto · kein eigener Server · deine Bücher werden nie hochgeladen · AdMob für Werbung und Firebase für Abstürze, abschaltbar · Sicherungen und Geteiltes gehen dahin, wohin du willst.'
     },
@@ -598,7 +598,7 @@ window.BV_POLICY = {
           'Eine Interstitial-Anzeige beim Schließen eines Buchs, und nur, wenn wirklich gelesen wurde',
           'Anzeigen mit Belohnung, immer freiwillig, um Regalthemen für 24 Stunden freizuschalten'
         ],
-        callout: 'Im Reader gibt es keine Werbung. Kein Banner, keine Unterbrechung mitten auf der Seite. Und in den ersten Tagen erscheint überhaupt keine Vollbildwerbung – nur das Video, das du selbst startest, um ein Thema freizuschalten; die Banner auf den Übersichtsseiten erscheinen dagegen von Anfang an.',
+        callout: 'Im Reader gibt es keine Werbung. Kein Banner, keine Unterbrechung mitten auf der Seite. Und am ersten Tag erscheint überhaupt keine Vollbildwerbung – nur das Video, das du selbst startest, um ein Thema freizuschalten; die Banner auf den Übersichtsseiten erscheinen dagegen von Anfang an.',
         warn: 'Du kannst deine Meinung jederzeit ändern: Unter Einstellungen → Werbung → Datenschutzoptionen für Werbung öffnet sich dasselbe Formular erneut, und deine neue Wahl ersetzt die alte. Der Eintrag erscheint nur dort, wo das Formular vorgeschrieben ist – siehst du ihn nicht, wurde in deiner Region keine Einwilligung abgefragt. Außerdem kannst du unter Android-Einstellungen → Google → Werbung das Anzeigen-Tracking einschränken oder deine ID löschen; nach dem Zurücksetzen werden Anzeigen nicht mehr mit der alten verknüpft.',
         links: [
           { label: 'Datenschutzerklärung von Google', href: 'https://policies.google.com/privacy' },
@@ -713,7 +713,7 @@ window.BV_POLICY = {
       eyebrow: 'Informativa sulla privacy',
       title: 'I tuoi libri. La tua lettura. Il tuo dispositivo.',
       sub: 'La tua biblioteca, i tuoi progressi, le tue annotazioni e le tue statistiche restano sul telefono e non vengono mai inviati. Escono solo gli annunci, i rapporti sugli arresti anomali — se non li disattivi — e ciò che scegli di inviare tu.',
-      meta: 'Ultimo aggiornamento: 6 novembre 2026',
+      meta: 'Ultimo aggiornamento: 4 dicembre 2026',
       author: 'Balda · di Daniel Barea',
       tldr: 'Senza account · nessun server nostro · i tuoi libri non vengono mai caricati · AdMob per gli annunci e Firebase per gli arresti, disattivabile · il backup e ciò che condividi vanno dove dici tu.'
     },
@@ -771,7 +771,7 @@ window.BV_POLICY = {
           'Un interstitial quando chiudi un libro, e solo se hai letto davvero',
           'Annunci con premio, sempre volontari, per sbloccare temi dei ripiani per 24 ore'
         ],
-        callout: 'Nel lettore non c’è pubblicità. Né banner né interruzioni a metà pagina. E nei primi giorni non compare alcun annuncio a schermo intero — solo il video che scegli di guardare per sbloccare un tema; i banner nelle schermate di navigazione invece compaiono fin dall’inizio.',
+        callout: 'Nel lettore non c’è pubblicità. Né banner né interruzioni a metà pagina. E il primo giorno non compare alcun annuncio a schermo intero — solo il video che scegli di guardare per sbloccare un tema; i banner nelle schermate di navigazione invece compaiono fin dall’inizio.',
         warn: 'Puoi cambiare idea quando vuoi: Impostazioni → Pubblicità → Opzioni di privacy per gli annunci riapre lo stesso modulo, e la nuova scelta sostituisce la precedente. Quella voce compare solo dove il modulo è obbligatorio: se non la vedi, nella tua regione il consenso non ti è stato chiesto. Inoltre, da Impostazioni di Android → Google → Annunci puoi limitare il tracciamento pubblicitario o eliminare il tuo identificativo; una volta reimpostato, gli annunci non sono più associati al precedente.',
         links: [
           { label: 'Norme sulla privacy di Google', href: 'https://policies.google.com/privacy' },
@@ -886,7 +886,7 @@ window.BV_POLICY = {
       eyebrow: 'Política de privacidade',
       title: 'Seus livros. Sua leitura. Seu dispositivo.',
       sub: 'Sua biblioteca, seu progresso, suas anotações e suas estatísticas ficam no celular e nunca são enviados. Só saem os anúncios, os relatórios de falha — se você não os desligar — e o que você decidir enviar.',
-      meta: 'Última atualização: 6 de novembro de 2026',
+      meta: 'Última atualização: 4 de dezembro de 2026',
       author: 'Balda · por Daniel Barea',
       tldr: 'Sem conta · nenhum servidor próprio · seus livros nunca são enviados · AdMob para os anúncios e Firebase para as falhas, com botão para desligar · o backup e o que você compartilha vão para onde você mandar.'
     },
@@ -944,7 +944,7 @@ window.BV_POLICY = {
           'Um intersticial ao fechar um livro, e só se houve leitura de verdade',
           'Anúncios premiados, sempre voluntários, para desbloquear temas de prateleira por 24 horas'
         ],
-        callout: 'Dentro do leitor não há publicidade. Nem banner nem interrupção no meio da página. E nos primeiros dias de uso nenhum anúncio de tela cheia aparece — só o vídeo que você escolher assistir para desbloquear um tema; os banners das telas de navegação aparecem desde o início.',
+        callout: 'Dentro do leitor não há publicidade. Nem banner nem interrupção no meio da página. E no primeiro dia de uso nenhum anúncio de tela cheia aparece — só o vídeo que você escolher assistir para desbloquear um tema; os banners das telas de navegação aparecem desde o início.',
         warn: 'Você pode mudar de ideia quando quiser: em Configurações → Anúncios → Opções de privacidade de anúncios o mesmo formulário é reaberto, e o que você escolher substitui a resposta anterior. Essa opção só aparece onde o formulário é obrigatório; se você não a vê, o consentimento não foi pedido na sua região. Além disso, em Configurações do Android → Google → Anúncios você pode limitar o rastreamento de anúncios ou apagar seu identificador; ao redefini-lo, os anúncios deixam de ser associados ao anterior.',
         links: [
           { label: 'Política de Privacidade do Google', href: 'https://policies.google.com/privacy' },
