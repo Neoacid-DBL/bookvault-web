@@ -78,7 +78,7 @@ window.BV_I18N = {
       sub: 'Tener libros también es colocarlos, subrayarlos, escucharlos y saber cuánto has leído.',
       items: [
         { icon: 'shelf',   label: 'Estantería',  title: 'Baldas de verdad',
-          body: 'Un mueble con baldas donde arrastras los libros con el dedo. Nombre y temática por balda, con su madera y su tipografía de lomo.' },
+          body: 'Un mueble con baldas donde arrastras los libros con el dedo. Nombre y temática por balda, con su madera y su tipografía de lomo, y detrás un fondo animado: noche estelar, gótico, Navidad nevada, bosque de las hadas o castillo del dragón.' },
         { icon: 'book',    label: 'Lector',      title: 'A tu medida',
           body: 'Tipografía, tamaño, interlineado, márgenes y temas día, noche, sepia y OLED. Pasa página con los botones de volumen, y la pantalla no se apaga mientras lees.' },
         { icon: 'voice',   label: 'Voz alta',    title: 'Te lo lee en voz alta',
@@ -225,7 +225,7 @@ window.BV_I18N = {
       sub: 'Owning books is also arranging them, marking them up, listening to them and knowing how much you have read.',
       items: [
         { icon: 'shelf',   label: 'Bookcase',  title: 'Shelves you arrange',
-          body: 'A real cabinet of shelves where you drag books with your finger. Each shelf gets a name and a theme, with its own wood and spine typeface.' },
+          body: 'A real cabinet of shelves where you drag books with your finger. Each shelf gets a name and a theme, with its own wood and spine typeface, and behind them all an animated background: starry night, gothic, snowy Christmas, fairy forest or dragon castle.' },
         { icon: 'book',    label: 'Reader',    title: 'Set up your way',
           body: 'Typeface, size, line height, margins and day, night, sepia and OLED themes. Turn pages with the volume buttons, and the screen stays on while you read.' },
         { icon: 'voice',   label: 'Read aloud',title: 'It reads to you',
@@ -372,7 +372,7 @@ window.BV_I18N = {
       sub: 'Avoir des livres, c’est aussi les ranger, les annoter, les écouter et savoir combien on a lu.',
       items: [
         { icon: 'shelf',   label: 'Étagères',     title: 'De vraies étagères',
-          body: 'Un meuble à étagères où vous glissez les livres du bout du doigt. Un nom et un thème par étagère, avec son bois et sa typographie de dos.' },
+          body: 'Un meuble à étagères où vous glissez les livres du bout du doigt. Un nom et un thème par étagère, avec son bois et sa typographie de dos, et derrière, un fond animé : nuit étoilée, gothique, Noël sous la neige, forêt des fées ou château du dragon.' },
         { icon: 'book',    label: 'Lecture',      title: 'À votre mesure',
           body: 'Police, taille, interligne, marges et thèmes jour, nuit, sépia et OLED. Tournez les pages avec les boutons de volume ; l’écran reste allumé pendant la lecture.' },
         { icon: 'voice',   label: 'Voix haute',   title: 'Il vous lit le livre',
@@ -519,7 +519,7 @@ window.BV_I18N = {
       sub: 'Bücher zu haben heißt auch, sie einzuräumen, zu markieren, anzuhören und zu wissen, wie viel du gelesen hast.',
       items: [
         { icon: 'shelf',   label: 'Regal',        title: 'Echte Regalbretter',
-          body: 'Ein Regal, in das du die Bücher mit dem Finger ziehst. Name und Thema pro Brett, mit eigenem Holz und eigener Rückenschrift.' },
+          body: 'Ein Regal, in das du die Bücher mit dem Finger ziehst. Name und Thema pro Brett, mit eigenem Holz und eigener Rückenschrift – und dahinter ein animierter Hintergrund: Sternennacht, Gotik, verschneite Weihnachten, Feenwald oder Drachenburg.' },
         { icon: 'book',    label: 'Reader',       title: 'Ganz nach deinem Geschmack',
           body: 'Schrift, Größe, Zeilenabstand, Ränder und die Themen Tag, Nacht, Sepia und OLED. Blättere mit den Lautstärketasten; der Bildschirm bleibt beim Lesen an.' },
         { icon: 'voice',   label: 'Vorlesen',     title: 'Es liest dir vor',
@@ -666,7 +666,7 @@ window.BV_I18N = {
       sub: 'Avere dei libri vuol dire anche sistemarli, sottolinearli, ascoltarli e sapere quanto hai letto.',
       items: [
         { icon: 'shelf',   label: 'Libreria',    title: 'Ripiani veri',
-          body: 'Un mobile a ripiani dove trascini i libri con il dito. Nome e tema per ogni ripiano, con il suo legno e il suo carattere sul dorso.' },
+          body: 'Un mobile a ripiani dove trascini i libri con il dito. Nome e tema per ogni ripiano, con il suo legno e il suo carattere sul dorso, e dietro uno sfondo animato: notte stellata, gotico, Natale innevato, bosco delle fate o castello del drago.' },
         { icon: 'book',    label: 'Lettore',     title: 'Su misura per te',
           body: 'Carattere, dimensione, interlinea, margini e temi giorno, notte, seppia e OLED. Gira pagina con i tasti del volume; lo schermo resta acceso mentre leggi.' },
         { icon: 'voice',   label: 'Voce alta',   title: 'Te lo legge ad alta voce',
@@ -813,7 +813,7 @@ window.BV_I18N = {
       sub: 'Ter livros também é organizá-los, grifá-los, ouvi-los e saber quanto você leu.',
       items: [
         { icon: 'shelf',   label: 'Estante',      title: 'Prateleiras de verdade',
-          body: 'Um móvel com prateleiras onde você arrasta os livros com o dedo. Nome e tema por prateleira, com sua madeira e sua tipografia de lombada.' },
+          body: 'Um móvel com prateleiras onde você arrasta os livros com o dedo. Nome e tema por prateleira, com sua madeira e sua tipografia de lombada, e atrás um fundo animado: noite estrelada, gótico, Natal com neve, floresta das fadas ou castelo do dragão.' },
         { icon: 'book',    label: 'Leitor',       title: 'Do seu jeito',
           body: 'Fonte, tamanho, entrelinha, margens e temas dia, noite, sépia e OLED. Vire a página com os botões de volume; a tela não apaga enquanto você lê.' },
         { icon: 'voice',   label: 'Voz alta',     title: 'Ele lê para você',
